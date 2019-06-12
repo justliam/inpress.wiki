@@ -5,6 +5,8 @@
 ### Files removed
 
 * rtl.css
+* languages/inpress.pot
+* languages/readme.txt
 
 ### Resources
 
