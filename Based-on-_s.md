@@ -5,3 +5,7 @@
 ### Files removed
 
 * rtl.css
+
+### Resources
+
+* [https://underscores.me](https://underscores.me)
