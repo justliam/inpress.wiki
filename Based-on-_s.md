@@ -4,4 +4,4 @@
 
 ### Files removed
 
-* 
+* rtl.css
